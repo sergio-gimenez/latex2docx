@@ -1,5 +1,7 @@
 # latex2docx
 
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF6433?logo=kofi&logoColor=white)](https://ko-fi.com/sergiogimenez)
+
 Convert LaTeX papers to Word (`.docx`) from source, with bibliography resolution and cleanup of LaTeX-specific artifacts.
 
 Unlike PDF-to-DOCX converters, this tool works directly from your `.tex` source, producing much cleaner output with proper text, resolved citations, and structured headings.
